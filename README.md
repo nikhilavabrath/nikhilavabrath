@@ -1,6 +1,6 @@
 # Hi, I'm Nikhil Avabrath
 
-Final-year Information Science and Engineering student at VTU, Bengaluru (graduating 2027, CGPA 8.04). I build backend systems in Java and Spring Boot, and AI tools in Python.
+Final-year Computer  Science and Engineering student at VTU, Bengaluru. I build backend systems in Java and Spring Boot, and AI tools in Python.
 
 **Open to software engineering internships and full-time roles:** SDE, Backend, Java, Data Engineering, AI and Cyber Security.
 
